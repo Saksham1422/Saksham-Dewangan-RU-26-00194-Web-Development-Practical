@@ -1,0 +1,113 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: http://127.0.0.1:5500/Practical-2%20College%20Event/index.html
+Subject: Event Registration
+Date: Wed, 23 Dec 2026 07:33:37 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--a88Ir6UURPRGA3CS6SzKVc8G0iWje3UoD6e6vJ1V4w----"
+
+
+------MultipartBoundary--a88Ir6UURPRGA3CS6SzKVc8G0iWje3UoD6e6vJ1V4w----
+Content-Type: text/html
+Content-ID: <frame-5F4DF3AA95C162C6E2F4248F469C8E20@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://127.0.0.1:5500/Practical-2%20College%20Event/index.html
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/=
+css" href=3D"cid:css-24de5d21-56d2-465e-bea5-f0f9f90c509f@mhtml.blink" />
+   =20
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1">
+    <title>Event Registration</title>
+   =20
+</head>
+<body>
+    <div class=3D"card">
+        <header>
+            <h1>Tech Fest 2027</h1>
+            <p>A college event with coding, quiz and gaming contests. Regis=
+ter now!</p>
+        </header>
+
+        <form id=3D"regForm">
+            <label for=3D"name">Participant Name</label>
+            <input type=3D"text" id=3D"name" placeholder=3D"Enter your name=
+" required=3D"">
+
+            <label for=3D"email">Email</label>
+            <input type=3D"email" id=3D"email" placeholder=3D"you@example.c=
+om" required=3D"">
+
+            <label for=3D"phone">Phone Number</label>
+            <input type=3D"tel" id=3D"phone" pattern=3D"[0-9]{10}" title=3D=
+"Enter 10 digits" placeholder=3D"10 digit number" required=3D"">
+
+            <label for=3D"dob">Date of Birth</label>
+            <input type=3D"date" id=3D"dob" required=3D"">
+
+            <label for=3D"event">Event Category</label>
+            <select id=3D"event" required=3D"">
+                <option value=3D"">Select event</option>
+                <option>Coding</option>
+                <option>Quiz</option>
+                <option>Gaming</option>
+            </select>
+
+            <input type=3D"checkbox" id=3D"terms" required=3D"">
+            <label for=3D"terms">I accept the terms and conditions</label><=
+br>
+
+            <input type=3D"submit" value=3D"Submit">
+            <input type=3D"reset" value=3D"Reset">
+            <p id=3D"msg"></p>
+        </form>
+    </div>
+
+   =20
+<!-- Code injected by live-server -->
+
+
+</body></html>
+------MultipartBoundary--a88Ir6UURPRGA3CS6SzKVc8G0iWje3UoD6e6vJ1V4w----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-24de5d21-56d2-465e-bea5-f0f9f90c509f@mhtml.blink
+
+@charset "utf-8";
+
+body { margin: 0px; padding: 25px; font-family: Arial; background: linear-g=
+radient(135deg, rgb(142, 0, 0), rgb(255, 112, 67)); min-height: 100vh; box-=
+sizing: border-box; }
+
+.card { max-width: 430px; margin: auto; background: white; border-radius: 2=
+0px; overflow: hidden; box-shadow: rgba(0, 0, 0, 0.35) 0px 12px 30px; }
+
+header { background: rgb(198, 40, 40); color: white; text-align: center; pa=
+dding: 20px; border-bottom: 6px dashed white; }
+
+form { padding: 25px; }
+
+label { font-weight: bold; color: rgb(142, 0, 0); }
+
+input:not([type=3D"checkbox"]):not([type=3D"submit"]):not([type=3D"reset"])=
+, select { width: 100%; box-sizing: border-box; padding: 11px; margin: 6px =
+0px 16px; border: 2px solid rgb(255, 205, 210); border-radius: 10px; }
+
+input:focus, select:focus { border-color: rgb(198, 40, 40); outline: none; =
+box-shadow: rgb(239, 154, 154) 0px 0px 8px; }
+
+input[type=3D"submit"], input[type=3D"reset"] { padding: 12px 28px; margin:=
+ 18px 8px 0px 0px; border: 2px solid rgb(198, 40, 40); border-radius: 25px;=
+ cursor: pointer; font-weight: bold; }
+
+input[type=3D"submit"] { background: rgb(198, 40, 40); color: white; }
+
+input[type=3D"reset"] { background: white; color: rgb(198, 40, 40); }
+
+input[type=3D"submit"]:hover, input[type=3D"reset"]:hover { transform: scal=
+e(1.07); }
+
+#msg { text-align: center; color: green; font-weight: bold; }
+------MultipartBoundary--a88Ir6UURPRGA3CS6SzKVc8G0iWje3UoD6e6vJ1V4w------

@@ -1,0 +1,83 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: http://127.0.0.1:5500/Practical-4%20Simple%20Calculator/index.html
+Subject: Simple Calculator
+Date: Wed, 23 Dec 2026 07:32:15 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--LWzIm0Hlc4TjhKBItNwrgDFbfX4syX1IvqxWq2wJ6C----"
+
+
+------MultipartBoundary--LWzIm0Hlc4TjhKBItNwrgDFbfX4syX1IvqxWq2wJ6C----
+Content-Type: text/html
+Content-ID: <frame-5D7B634919C7ED672C814B13F71C365F@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://127.0.0.1:5500/Practical-4%20Simple%20Calculator/index.html
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8">
+   =20
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1">
+    <title>Simple Calculator</title>
+    <link rel=3D"stylesheet" href=3D"http://127.0.0.1:5500/Practical-4%20Si=
+mple%20Calculator/4style.css">
+</head>
+<body>
+    <div class=3D"calc">
+        <h1>Calculator</h1>
+        <div id=3D"result">0</div>
+
+        <input type=3D"number" id=3D"num1" placeholder=3D"First number">
+        <input type=3D"number" id=3D"num2" placeholder=3D"Second number">
+
+        <div class=3D"buttons">
+            <button id=3D"addBtn">+ Add</button>
+            <button id=3D"subBtn">- Subtract</button>
+            <button id=3D"mulBtn">* Multiply</button>
+            <button id=3D"divBtn">=C3=B7 Divide</button>
+        </div>
+        <button id=3D"clearBtn">Clear</button>
+    </div>
+
+   =20
+<!-- Code injected by live-server -->
+
+
+</body></html>
+------MultipartBoundary--LWzIm0Hlc4TjhKBItNwrgDFbfX4syX1IvqxWq2wJ6C----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://127.0.0.1:5500/Practical-4%20Simple%20Calculator/4style.css
+
+@charset "utf-8";
+
+body { margin: 0px; min-height: 100vh; display: flex; justify-content: cent=
+er; align-items: center; font-family: Arial; background: linear-gradient(13=
+5deg, rgb(142, 0, 0), rgb(255, 112, 67)); }
+
+.calc { width: 320px; padding: 25px; background: rgb(33, 33, 33); border-ra=
+dius: 25px; box-shadow: rgba(0, 0, 0, 0.45) 0px 20px 40px; text-align: cent=
+er; }
+
+h1 { color: white; margin-top: 0px; }
+
+#result { background: rgb(255, 235, 238); color: rgb(142, 0, 0); font-size:=
+ 26px; font-weight: bold; padding: 20px; border-radius: 12px; text-align: r=
+ight; overflow-wrap: anywhere; }
+
+input { width: 100%; box-sizing: border-box; padding: 12px; margin-top: 14p=
+x; border: 2px solid rgb(198, 40, 40); border-radius: 10px; font-size: 16px=
+; }
+
+.buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin=
+: 16px 0px 10px; }
+
+button { padding: 14px; border-width: medium; border-style: none; border-co=
+lor: currentcolor; border-image: none; border-radius: 12px; background: rgb=
+(198, 40, 40); color: white; font-size: 16px; cursor: pointer; }
+
+button:hover { background: rgb(255, 82, 82); transform: scale(1.04); }
+
+#clearBtn { width: 100%; background: rgb(97, 97, 97); }
+------MultipartBoundary--LWzIm0Hlc4TjhKBItNwrgDFbfX4syX1IvqxWq2wJ6C------

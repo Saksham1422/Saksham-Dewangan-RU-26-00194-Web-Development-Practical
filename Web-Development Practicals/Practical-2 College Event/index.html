@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Event Registration</title>
+    <style>
+        body { margin: 0; padding: 25px; font-family: Arial; background: linear-gradient(135deg, #8e0000, #ff7043); min-height: 100vh; box-sizing: border-box; }
+        .card { max-width: 430px; margin: auto; background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 12px 30px rgba(0,0,0,0.35); }
+        header { background: #c62828; color: white; text-align: center; padding: 20px; border-bottom: 6px dashed white; }
+        form { padding: 25px; }
+        label { font-weight: bold; color: #8e0000; }
+        input:not([type=checkbox]):not([type=submit]):not([type=reset]), select {
+            width: 100%; box-sizing: border-box; padding: 11px; margin: 6px 0 16px;
+            border: 2px solid #ffcdd2; border-radius: 10px;
+        }
+        input:focus, select:focus { border-color: #c62828; outline: none; box-shadow: 0 0 8px #ef9a9a; }
+        input[type=submit], input[type=reset] { padding: 12px 28px; margin: 18px 8px 0 0; border: 2px solid #c62828; border-radius: 25px; cursor: pointer; font-weight: bold; }
+        input[type=submit] { background: #c62828; color: white; }
+        input[type=reset] { background: white; color: #c62828; }
+        input[type=submit]:hover, input[type=reset]:hover { transform: scale(1.07); }
+        #msg { text-align: center; color: green; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <header>
+            <h1>Tech Fest 2027</h1>
+            <p>A college event with coding, quiz and gaming contests. Register now!</p>
+        </header>
+
+        <form id="regForm">
+            <label for="name">Participant Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="you@example.com" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" pattern="[0-9]{10}" title="Enter 10 digits" placeholder="10 digit number" required>
+
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" required>
+
+            <label for="event">Event Category</label>
+            <select id="event" required>
+                <option value="">Select event</option>
+                <option>Coding</option>
+                <option>Quiz</option>
+                <option>Gaming</option>
+            </select>
+
+            <input type="checkbox" id="terms" required>
+            <label for="terms">I accept the terms and conditions</label><br>
+
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+            <p id="msg"></p>
+        </form>
+    </div>
+
+    <script src="2script.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+body { margin: 0; font-family: Arial; background: #fff5f5; text-align: center; }
+header {
+    background: linear-gradient(135deg, #8e0000, #ff7043);
+    color: white;
+    padding: 40px 20px 60px;
+    border-radius: 0 0 50% 50% / 0 0 40px 40px;
+}
+.courses { display: flex; justify-content: center; align-items: flex-start; padding: 20px; }
+.course {
+    width: 30%;
+    margin: 12px;
+    padding: 25px;
+    background: white;
+    border: 2px solid #ffcdd2;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(142, 0, 0, 0.15);
+    transition: 0.3s;
+}
+.course:hover { transform: translateY(-10px); border-color: #c62828; }
+.icon { font-size: 50px; }
+h2 { color: #c62828; }
+span { background: #ffebee; color: #8e0000; padding: 6px 16px; border-radius: 20px; font-weight: bold; }
+button { background: #c62828; color: white; border: none; padding: 11px 22px; border-radius: 25px; cursor: pointer; }
+button:hover { background: #8e0000; }
+.details { display: none; border-top: 2px dashed #ef9a9a; padding-top: 12px; }
+.details.show { display: block; }
+@media (max-width: 700px) {
+    .courses { flex-direction: column; align-items: stretch; }
+    .course { width: auto; }
+}

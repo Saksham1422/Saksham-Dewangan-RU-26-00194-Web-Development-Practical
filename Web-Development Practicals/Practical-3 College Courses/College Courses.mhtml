@@ -1,0 +1,115 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: http://127.0.0.1:5500/Practical-3%20College%20Courses/index.html
+Subject: College Courses
+Date: Wed, 23 Dec 2026 07:33:05 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--ABQU3wkEcDqC9lTGHEiMZ7VWnqteTrEzmhNcTQPvJM----"
+
+
+------MultipartBoundary--ABQU3wkEcDqC9lTGHEiMZ7VWnqteTrEzmhNcTQPvJM----
+Content-Type: text/html
+Content-ID: <frame-3471DFC4BEAB7B4E00F645C1CC7264B3@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://127.0.0.1:5500/Practical-3%20College%20Courses/index.html
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8">
+   =20
+    <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=
+=3D1">
+    <title>College Courses</title>
+    <link rel=3D"stylesheet" href=3D"http://127.0.0.1:5500/Practical-3%20Co=
+llege%20Courses/3style.css">
+</head>
+<body>
+    <header>
+        <h1>Our College Courses</h1>
+        <p>Choose your path, build your future</p>
+    </header>
+
+    <main class=3D"courses">
+        <section class=3D"course">
+            <div class=3D"icon">=F0=9F=92=BB</div>
+            <h2>B.Tech CSE</h2>
+            <span>4 Years</span>
+            <p>Learn programming, databases and networking.</p>
+            <button>View Details</button>
+            <p class=3D"details">Subjects: C, Java, DBMS, Operating System<=
+/p>
+        </section>
+
+        <section class=3D"course">
+            <div class=3D"icon">=F0=9F=8C=90</div>
+            <h2>BCA</h2>
+            <span>3 Years</span>
+            <p>Learn computer applications and web development.</p>
+            <button>View Details</button>
+            <p class=3D"details">Subjects: HTML, CSS, JavaScript, Python</p=
+>
+        </section>
+
+        <section class=3D"course">
+            <div class=3D"icon">=F0=9F=9A=80</div>
+            <h2>MCA</h2>
+            <span>2 Years</span>
+            <p>Learn advanced software development.</p>
+            <button>View Details</button>
+            <p class=3D"details">Subjects: Cloud, AI, Software Engineering<=
+/p>
+        </section>
+    </main>
+
+   =20
+<!-- Code injected by live-server -->
+
+
+</body></html>
+------MultipartBoundary--ABQU3wkEcDqC9lTGHEiMZ7VWnqteTrEzmhNcTQPvJM----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://127.0.0.1:5500/Practical-3%20College%20Courses/3style.css
+
+@charset "utf-8";
+
+body { margin: 0px; font-family: Arial; background: rgb(255, 245, 245); tex=
+t-align: center; }
+
+header { background: linear-gradient(135deg, rgb(142, 0, 0), rgb(255, 112, =
+67)); color: white; padding: 40px 20px 60px; border-radius: 0px 0px 50% 50%=
+ / 0px 0px 40px 40px; }
+
+.courses { display: flex; justify-content: center; align-items: flex-start;=
+ padding: 20px; }
+
+.course { width: 30%; margin: 12px; padding: 25px; background: white; borde=
+r: 2px solid rgb(255, 205, 210); border-radius: 20px; box-shadow: rgba(142,=
+ 0, 0, 0.15) 0px 8px 20px; transition: 0.3s; }
+
+.course:hover { transform: translateY(-10px); border-color: rgb(198, 40, 40=
+); }
+
+.icon { font-size: 50px; }
+
+h2 { color: rgb(198, 40, 40); }
+
+span { background: rgb(255, 235, 238); color: rgb(142, 0, 0); padding: 6px =
+16px; border-radius: 20px; font-weight: bold; }
+
+button { background: rgb(198, 40, 40); color: white; border-width: medium; =
+border-style: none; border-color: currentcolor; border-image: none; padding=
+: 11px 22px; border-radius: 25px; cursor: pointer; }
+
+button:hover { background: rgb(142, 0, 0); }
+
+.details { display: none; border-top: 2px dashed rgb(239, 154, 154); paddin=
+g-top: 12px; }
+
+.details.show { display: block; }
+
+@media (max-width: 700px) {
+  .courses { flex-direction: column; align-items: stretch; }
+  .course { width: auto; }
+}
+------MultipartBoundary--ABQU3wkEcDqC9lTGHEiMZ7VWnqteTrEzmhNcTQPvJM------

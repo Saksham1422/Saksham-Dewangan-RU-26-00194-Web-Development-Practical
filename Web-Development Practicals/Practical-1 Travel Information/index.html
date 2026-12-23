@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Explore Mainpat</title>
+    <style>
+        body { margin: 0; font-family: Arial; background: #fff5f5; color: #333; line-height: 1.7; }
+        header {
+            background: linear-gradient(#8e0000, #ff7043);
+            color: white;
+            text-align: center;
+            padding-top: 40px;
+        }
+        h1 { font-size: 56px; margin: 0; letter-spacing: 6px; }
+        .hills {
+            height: 90px;
+            background: #fff5f5;
+            clip-path: polygon(0 100%, 0 70%, 20% 10%, 38% 65%, 58% 0, 80% 70%, 90% 35%, 100% 60%, 100% 100%);
+        }
+        main { max-width: 650px; margin: auto; padding: 20px; }
+        h2, h3 { color: #c62828; }
+        hr { border: 2px dashed #ef9a9a; margin: 25px 0; }
+        ul { list-style: none; padding: 0; }
+        li {
+            background: white;
+            margin: 12px 0;
+            padding: 15px;
+            border-left: 8px solid #c62828;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+        li:hover { transform: translateX(12px); background: #ffebee; }
+        button { background: #c62828; color: white; border: none; padding: 12px 25px; border-radius: 25px; cursor: pointer; }
+        #fact { font-weight: bold; text-align: center; }
+    </style>
+</head>
+<body>
+    <!-- Purpose: This webpage gives travel information about Mainpat -->
+    <header>
+        <h1>MAINPAT</h1>
+        <div>The Shimla of Chhattisgarh</div>
+        <div class="hills"></div>
+    </header>
+
+    <main>
+        <h2>About Mainpat</h2>
+        <p>Mainpat is a beautiful hill station in <b>Surguja</b> district.<br>It is known for its <i>cool weather</i> and green hills.</p>
+        <p>Many <mark>Tibetan people</mark> live here.<br>Their monasteries and culture make this place special.</p>
+
+        <hr>
+
+        <h3>Places to Visit</h3>
+        <ul>
+            <li><b>Tiger Point</b><br>A lovely waterfall surrounded by forest.</li>
+            <li><b>Ulta Pani</b><br>Here water appears to flow uphill.</li>
+            <li><b>Jaljali</b><br>The ground feels bouncy when you jump.</li>
+        </ul>
+
+        <center>
+            <button id="factBtn">Show Fun Fact</button>
+            <div id="fact"></div>
+        </center>
+    </main>
+
+    <script>
+        document.getElementById("factBtn").addEventListener("click", function () {
+            document.getElementById("fact").textContent = "Mainpat is also famous for growing potatoes!";
+        });
+    </script>
+</body>
+</html>
